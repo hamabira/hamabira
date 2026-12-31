@@ -1,5 +1,5 @@
-### BENI
+[![BENI — beni, Software Engineer](./assets/beni.svg)](https://imbeni.dev)
 
-I build web and mobile apps with TypeScript and Python.
+誰のどんな課題を、なぜ解くのかを考え、小さく作って試しながら、実際に使えるプロダクトへ育てています。
 
-[imbeni.dev](https://imbeni.dev) · [Email](mailto:contact@imbeni.dev)
+[Products](https://imbeni.dev/#products) · [Tech Stack](https://imbeni.dev/#stack) · [Journey](https://imbeni.dev/#journey) · [Let’s Talk](mailto:contact@imbeni.dev)
